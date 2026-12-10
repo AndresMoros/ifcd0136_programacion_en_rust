@@ -1,0 +1,1 @@
+Crea un proyecto con cargo. Correo los numeros del 1 al 30 e imprime "Par" si son multiplos de 2, "X cinco" si lo son de 5 y "X ambos" si lo son de ambos, o el numero en otro caso. Al final, muestra la suma de los numeros que no son multiplos de 3 ni de 5.
